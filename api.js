@@ -2,6 +2,7 @@
   var previous = window.ANIMANXWA_API;
   window.ANIMANXWA_API = "https://animanxwa-server-dloj.onrender.com";
   var api = window.ANIMANXWA_API;
+  try { localStorage.setItem("ax_api", api); } catch (e) {}
 
   if (location.hostname === "server.zerion.uz") {
     var label = document.getElementById("api-url");
