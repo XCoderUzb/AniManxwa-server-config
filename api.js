@@ -1,6 +1,6 @@
 (function () {
   var previous = window.ANIMANXWA_API;
-  window.ANIMANXWA_API = "https://api.zerion.uz";
+  window.ANIMANXWA_API = "https://animanxwa-server-dloj.onrender.com";
   var api = window.ANIMANXWA_API;
 
   if (location.hostname === "server.zerion.uz") {
